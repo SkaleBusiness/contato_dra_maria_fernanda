@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Maria Fernanda Veloso | Saúde da Mulher",
+  "description": "Atendimento médico voltado à saúde da mulher, prevenção, contracepção, climatério e menopausa em Rio Verde – GO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
